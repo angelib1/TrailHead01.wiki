@@ -1,6 +1,9 @@
 Welcome to the TrailHead01 wiki!
 
+
+
 Create a maintenance window -Code
+https://blog.internetcreations.com/2012/05/blocking-user-access-during-maintenance-windows/#.VmmwVvmrStF
 http://simplysfdc.blogspot.mx/2013/05/disable-user-login-to-salesforce.html
 
 Create a maintenance window

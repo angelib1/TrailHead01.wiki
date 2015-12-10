@@ -1,5 +1,9 @@
 Welcome to the TrailHead01 wiki!
 
+Lightning Process Builder and Invocable Methods
+http://bobbuzzard.blogspot.mx/2015/02/lightning-process-builder-and-invocable.html
+
+
 Lightning Design System
 https://www.lightningdesignsystem.com
 

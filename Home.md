@@ -5,6 +5,8 @@ https://drive.google.com/file/d/0Bz_cWW42o9H9czZGWFhLMTQ1bHM/view?usp=sharing
 
 Force IDE
 https://developer.salesforce.com/page/Force.com_IDE
+https://developer.salesforce.com/page/Force.com_IDE_Installation
+
 
 Enterprise Architecture
 Singel Org. Vs Multi Org

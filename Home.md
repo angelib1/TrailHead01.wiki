@@ -1,5 +1,7 @@
 Welcome to the TrailHead01 wiki!
 
+Create a maintenance window -Code
+http://simplysfdc.blogspot.mx/2013/05/disable-user-login-to-salesforce.html
 
 Create a maintenance window
 https://developer.salesforce.com/docs/atlas.en-us.dev_lifecycle.meta/dev_lifecycle/deploy_schedule_profiles.htm

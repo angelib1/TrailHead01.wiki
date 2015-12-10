@@ -1,5 +1,19 @@
 Welcome to the TrailHead01 wiki!
 
+Salesforce Security Model
+https://drive.google.com/file/d/0Bz_cWW42o9H9czZGWFhLMTQ1bHM/view?usp=sharing
+
+Force IDE
+https://developer.salesforce.com/page/Force.com_IDE
+
+Enterprise Architecture
+Singel Org. Vs Multi Org
+https://developer.salesforce.com/blogs/developer-relations/2014/10/enterprise-architecture-multi-org-strategy.html
+
+https://developer.salesforce.com/blogs/developer-relations/2014/11/enterprise-data-architecture.html
+
+https://resources.docs.salesforce.com/sfdc/pdf/salesforce_development_lifecycle.pdf
+
 
 Create a saleforce1 app
 https://developer.salesforce.com/trailhead/project/quickstart-devzone-app/devzone-app-4

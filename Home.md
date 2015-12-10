@@ -1,6 +1,15 @@
 Welcome to the TrailHead01 wiki!
 
 
+Build a Visualforce App with the Lightning Design System
+https://developer.salesforce.com/trailhead/project/workshop-lightning-design-system-visualforce
+
+Develop with Mobile SDK
+https://developer.salesforce.com/trailhead/trail/mobile_sdk_intro
+
+
+Salesaforce Development LifeCycle
+https://resources.docs.salesforce.com/sfdc/pdf/salesforce_development_lifecycle.pdf
 
 Create a maintenance window -Code
 https://blog.internetcreations.com/2012/05/blocking-user-access-during-maintenance-windows/#.VmmwVvmrStF
